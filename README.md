@@ -6,7 +6,7 @@ This unofficial Home Assistant app listens to Forza Horizon 6 **Data Out** over 
 
 <img width="568" height="242" alt="image" src="https://github.com/user-attachments/assets/f161f3b1-0681-476f-a587-b70611df3600" />
 
-> **Experimental beta, 1.1.3:** Not affiliated with Forza, Microsoft, Playground Games, WLED, or Home Assistant. Tested locally on Home Assistant OS; independent installation and driving behavior have not yet been verified.
+> This is an unofficial app and is not affiliated with Forza, Microsoft, Playground Games, WLED, or Home Assistant.
 
 ## Quick start
 
